@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+
+@theme {
+  --font-sans: "Space Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-display: "Bebas Neue", sans-serif;
+  --font-serif: "DM Serif Display", serif;
+
+  --color-milker-black: #0a0a08;
+  --color-milker-cream: #f0ead6;
+  --color-milker-milk: #faf6e8;
+  --color-milker-gold: #d4a843;
+  --color-milker-red: #c0392b;
+  --color-milker-green: #27ae60;
+  --color-milker-muted: #6b6455;
+}
+
+@layer base {
+  body {
+    @apply bg-milker-black text-milker-cream font-sans antialiased selection:bg-milker-gold selection:text-milker-black;
+  }
+}

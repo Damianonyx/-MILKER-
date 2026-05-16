@@ -1,0 +1,8 @@
+{
+  "name": "$MILKER — The Cow That Lifts",
+  "description": "An editorial deep-dive into the lactose-fueled mythology of $MILKER, the memecoin that trains while you sleep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
